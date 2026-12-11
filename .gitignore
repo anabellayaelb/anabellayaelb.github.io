@@ -1,0 +1,8 @@
+node_modules
+dist
+dist-ssr
+.env.local
+.env.production.local
+.DS_Store
+# Notas locales: no se suben al repositorio público
+NOTAS_LOCALES/
